@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    environment:
+      APP_KEY: ${APP_KEY}
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
