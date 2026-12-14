@@ -10,7 +10,7 @@ The app needs a valid licence key in the `APP_KEY` environment variable. It exit
 APP_KEY=... docker compose up --build
 ```
 
-The app is ready when `GET http://localhost:3000/health` returns 200.
+The app is ready when `GET http://localhost:3000/health` returns 200 with `{"status": "ok", "items": <count>}`, where `items` is how many items the list holds.
 
 ## API
 
